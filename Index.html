@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Você é Especial ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #111;
+    font-family: Arial, sans-serif;
+}
+
+.heart {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    background: red;
+    transform: rotate(-45deg);
+    animation: pulse 1.5s infinite;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: red;
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -110px;
+    left: 0;
+}
+
+.heart::after {
+    left: 110px;
+    top: 0;
+}
+
+.text {
+    position: absolute;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    transform: rotate(45deg);
+    text-align: center;
+    width: 200px;
+    z-index: 1;
+}
+
+@keyframes pulse {
+    0%,100% { transform: rotate(-45deg) scale(1); }
+    50% { transform: rotate(-45deg) scale(1.1); }
+}
+</style>
+</head>
+<body>
+
+<div class="heart">
+    <div class="text">Você é Especial</div>
+</div>
+
+<script>
+console.log("❤️ Você é Especial ❤️");
+</script>
+
+</body>
+</html>
